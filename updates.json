@@ -1,0 +1,22 @@
+{
+  "guy-pdf": {
+    "version": "1.2",
+    "url": "https://github.com/OWNER/guyguy-tools/releases/download/guy-pdf-1.2/Guy-PDF-Setup-1.2.exe",
+    "notes": "Nama baru: Guy PDF. Ada tombol Cek update."
+  },
+  "guyguy-downloader": {
+    "version": "1.1",
+    "url": "https://github.com/OWNER/guyguy-tools/releases/download/guyguy-downloader-1.1/GuyGuy-Downloader-Setup-1.1.exe",
+    "notes": "Ekstensi Chrome/Edge: semua download browser diambil alih GuyGuy. Jalan di tray."
+  },
+  "guy-all-downloader": {
+    "version": "1.1",
+    "url": "https://github.com/OWNER/guyguy-tools/releases/download/guy-all-downloader-1.1/Guy-All-Downloader-Portable-1.1.zip",
+    "notes": "Versi portable (tanpa install)."
+  },
+  "guy-tuneup": {
+    "version": "1.1",
+    "url": "https://github.com/OWNER/guyguy-tools/releases/download/guy-tuneup-1.1/Guy.TuneUp.exe",
+    "notes": "Nama baru: Guy TuneUp. Ada tombol Cek update."
+  }
+}
