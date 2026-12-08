@@ -1,8 +1,8 @@
 {
   "guy-pdf": {
-    "version": "1.2",
-    "url": "https://github.com/mfelbi/gg-t/releases/download/guy-pdf-1.2/Guy-PDF-Setup-1.2.exe",
-    "notes": "Nama baru: Guy PDF. Ada tombol Cek update."
+    "version": "1.3",
+    "url": "https://github.com/mfelbi/gg-t/releases/download/guy-pdf-1.3/Guy-PDF-Setup-1.3.exe",
+    "notes": "Halaman PDF bisa digulir bersambung ke bawah (seperti Adobe). Ada tombol Hapus halaman di Edit PDF. Plus beberapa perbaikan (buka kunci PDF, Organize, Redact, stabilo, Create PDF dari Office)."
   },
   "guyguy-downloader": {
     "version": "1.1",
